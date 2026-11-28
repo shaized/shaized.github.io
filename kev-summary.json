@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-11-25T19:48:12.4344Z",
- "catalogVersion": "2026.11.25",
- "count": 1805,
+ "dateReleased": "2026-11-27T18:03:12.5733Z",
+ "catalogVersion": "2026.11.27",
+ "count": 1808,
  "ransomware": 362,
- "added30": 47,
- "added90": 120,
+ "added30": 46,
+ "added90": 123,
  "vendorCount": 303,
  "vendors": [
   {
@@ -87,10 +87,34 @@
   },
   {
    "month": "2026-11",
-   "count": 39
+   "count": 42
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-136716",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "dateAdded": "2026-11-27",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-129243",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-11-27",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-120705",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "dateAdded": "2026-11-27",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-133469",
    "vendor": "Vates",
@@ -112,30 +136,6 @@
    "vendor": "Mitel",
    "product": "MiCollab",
    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-11-25",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-133311",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Weak Authentication Vulnerability",
-   "dateAdded": "2026-11-25",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-133303",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab XML Injection Vulnerability",
-   "dateAdded": "2026-11-25",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-133275",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
    "dateAdded": "2026-11-25",
    "ransomware": false
   }
