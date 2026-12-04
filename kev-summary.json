@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-11-30T19:44:39.2733Z",
- "catalogVersion": "2026.11.30",
- "count": 1810,
+ "dateReleased": "2026-12-03T17:50:29.3601Z",
+ "catalogVersion": "2026.12.03",
+ "count": 1811,
  "ransomware": 362,
  "added30": 44,
- "added90": 123,
+ "added90": 116,
  "vendorCount": 304,
  "vendors": [
   {
@@ -41,10 +41,6 @@
   }
  ],
  "months": [
-  {
-   "month": "2025-12",
-   "count": 20
-  },
   {
    "month": "2026-01",
    "count": 17
@@ -88,9 +84,21 @@
   {
    "month": "2026-11",
    "count": 44
+  },
+  {
+   "month": "2026-12",
+   "count": 1
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "dateAdded": "2026-12-03",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-61500",
    "vendor": "Rejetto",
@@ -129,14 +137,6 @@
    "product": "GeoServer",
    "name": "OSGeo GeoServer XML Injection Vulnerability",
    "dateAdded": "2026-11-27",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-133469",
-   "vendor": "Vates",
-   "product": "Xen Orchestra",
-   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-   "dateAdded": "2026-11-25",
    "ransomware": false
   }
  ]
