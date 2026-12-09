@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-12-07T17:52:49.0146Z",
- "catalogVersion": "2026.12.07",
+ "dateReleased": "2026-12-08T17:37:16.9325Z",
+ "catalogVersion": "2026.12.08",
  "count": 1815,
- "ransomware": 362,
+ "ransomware": 363,
  "added30": 46,
- "added90": 116,
+ "added90": 112,
  "vendorCount": 305,
  "vendors": [
   {
