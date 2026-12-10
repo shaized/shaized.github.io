@@ -1,19 +1,19 @@
 {
- "dateReleased": "2026-12-08T17:37:16.9325Z",
- "catalogVersion": "2026.12.08",
- "count": 1815,
+ "dateReleased": "2026-12-09T20:16:27.4496Z",
+ "catalogVersion": "2026.12.09",
+ "count": 1821,
  "ransomware": 363,
- "added30": 46,
- "added90": 112,
+ "added30": 48,
+ "added90": 116,
  "vendorCount": 305,
  "vendors": [
   {
    "name": "Microsoft",
-   "count": 393
+   "count": 394
   },
   {
    "name": "Cisco",
-   "count": 104
+   "count": 105
   },
   {
    "name": "Apple",
@@ -87,56 +87,56 @@
   },
   {
    "month": "2026-12",
-   "count": 5
+   "count": 11
   }
  ],
  "latest": [
   {
-   "cveID": "CVE-2026-145693",
+   "cveID": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "dateAdded": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "dateAdded": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "dateAdded": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-09",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-142748",
    "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "dateAdded": "2026-12-07",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "dateAdded": "2026-12-09",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "dateAdded": "2026-12-04",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "dateAdded": "2026-12-04",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "dateAdded": "2026-12-04",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "dateAdded": "2026-12-03",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "dateAdded": "2026-11-30",
+   "cveID": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "dateAdded": "2026-12-09",
    "ransomware": false
   }
  ]
