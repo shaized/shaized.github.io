@@ -1,15 +1,15 @@
 {
- "dateReleased": "2026-12-09T20:16:27.4496Z",
- "catalogVersion": "2026.12.09",
- "count": 1821,
- "ransomware": 363,
- "added30": 48,
+ "dateReleased": "2026-12-10T20:48:33.5411Z",
+ "catalogVersion": "2026.12.10",
+ "count": 1825,
+ "ransomware": 364,
+ "added30": 46,
  "added90": 116,
  "vendorCount": 305,
  "vendors": [
   {
    "name": "Microsoft",
-   "count": 394
+   "count": 395
   },
   {
    "name": "Cisco",
@@ -87,10 +87,42 @@
   },
   {
    "month": "2026-12",
-   "count": 11
+   "count": 15
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "dateAdded": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "dateAdded": "2026-12-10",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "dateAdded": "2026-12-10",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-52910",
    "vendor": "Linux",
@@ -104,38 +136,6 @@
    "vendor": "Meta Platforms",
    "product": "WhatsApp",
    "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "dateAdded": "2026-12-09",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "dateAdded": "2026-12-09",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "dateAdded": "2026-12-09",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-142748",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "dateAdded": "2026-12-09",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
    "dateAdded": "2026-12-09",
    "ransomware": false
   }
