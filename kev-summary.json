@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-12-11T20:18:40.5654Z",
- "catalogVersion": "2026.12.11",
- "count": 1826,
- "ransomware": 364,
+ "dateReleased": "2026-12-15T17:48:53.3599Z",
+ "catalogVersion": "2026.12.15",
+ "count": 1828,
+ "ransomware": 366,
  "added30": 47,
- "added90": 117,
+ "added90": 115,
  "vendorCount": 305,
  "vendors": [
   {
@@ -87,10 +87,26 @@
   },
   {
    "month": "2026-12",
-   "count": 16
+   "count": 18
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "dateAdded": "2026-12-15",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "dateAdded": "2026-12-15",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-140097",
    "vendor": "Vite",
@@ -121,22 +137,6 @@
    "product": "Windows",
    "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
    "dateAdded": "2026-12-10",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "dateAdded": "2026-12-10",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "dateAdded": "2026-12-09",
    "ransomware": false
   }
  ]
