@@ -1,9 +1,9 @@
 {
- "dateReleased": "2026-12-16T20:17:57.528Z",
- "catalogVersion": "2026.12.16",
- "count": 1850,
+ "dateReleased": "2026-12-17T20:04:47.4534Z",
+ "catalogVersion": "2026.12.17",
+ "count": 1853,
  "ransomware": 366,
- "added30": 69,
+ "added30": 71,
  "added90": 137,
  "vendorCount": 310,
  "vendors": [
@@ -87,10 +87,34 @@
   },
   {
    "month": "2026-12",
-   "count": 40
+   "count": 43
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "dateAdded": "2026-12-17",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-17",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "dateAdded": "2026-12-17",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-86934",
    "vendor": "Claris",
@@ -112,30 +136,6 @@
    "vendor": "Veeam",
    "product": "Service Provider Console",
    "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "dateAdded": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "dateAdded": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-145705",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "dateAdded": "2026-12-16",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-142383",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
    "dateAdded": "2026-12-16",
    "ransomware": false
   }
