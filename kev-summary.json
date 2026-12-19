@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-12-17T20:04:47.4534Z",
- "catalogVersion": "2026.12.17",
- "count": 1853,
+ "dateReleased": "2026-12-18T19:46:51.5617Z",
+ "catalogVersion": "2026.12.18",
+ "count": 1861,
  "ransomware": 366,
- "added30": 71,
- "added90": 137,
+ "added30": 75,
+ "added90": 145,
  "vendorCount": 310,
  "vendors": [
   {
@@ -87,56 +87,56 @@
   },
   {
    "month": "2026-12",
-   "count": 43
+   "count": 51
   }
  ],
  "latest": [
   {
-   "cveID": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "dateAdded": "2026-12-17",
+   "cveID": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-17",
+   "cveID": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "dateAdded": "2026-12-17",
+   "cveID": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "dateAdded": "2026-12-16",
+   "cveID": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "dateAdded": "2026-12-16",
+   "cveID": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   },
   {
-   "cveID": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "dateAdded": "2026-12-16",
+   "cveID": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-18",
    "ransomware": false
   }
  ]
