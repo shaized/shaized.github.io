@@ -1,10 +1,10 @@
 {
- "dateReleased": "2026-12-18T19:46:51.5617Z",
- "catalogVersion": "2026.12.18",
- "count": 1861,
+ "dateReleased": "2026-12-22T17:44:22.387Z",
+ "catalogVersion": "2026.12.22",
+ "count": 1863,
  "ransomware": 366,
- "added30": 75,
- "added90": 145,
+ "added30": 73,
+ "added90": 142,
  "vendorCount": 310,
  "vendors": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "name": "Apple",
-   "count": 98
+   "count": 99
   },
   {
    "name": "Adobe",
@@ -87,10 +87,26 @@
   },
   {
    "month": "2026-12",
-   "count": 51
+   "count": 53
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-155117",
    "vendor": "Mitel",
@@ -120,22 +136,6 @@
    "vendor": "Acronis",
    "product": "Acronis Backup",
    "name": "Acronis Backup OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "dateAdded": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
    "dateAdded": "2026-12-18",
    "ransomware": false
   }
