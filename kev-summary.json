@@ -1,11 +1,11 @@
 {
- "dateReleased": "2026-12-22T17:44:22.387Z",
- "catalogVersion": "2026.12.22",
- "count": 1863,
+ "dateReleased": "2026-12-23T17:48:01.4745Z",
+ "catalogVersion": "2026.12.23",
+ "count": 1867,
  "ransomware": 366,
- "added30": 73,
- "added90": 142,
- "vendorCount": 310,
+ "added30": 75,
+ "added90": 144,
+ "vendorCount": 312,
  "vendors": [
   {
    "name": "Microsoft",
@@ -87,10 +87,42 @@
   },
   {
    "month": "2026-12",
-   "count": 53
+   "count": 57
   }
  ],
  "latest": [
+  {
+   "cveID": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "dateAdded": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "dateAdded": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "dateAdded": "2026-12-23",
+   "ransomware": false
+  },
+  {
+   "cveID": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-23",
+   "ransomware": false
+  },
   {
    "cveID": "CVE-2026-145459",
    "vendor": "Apple",
@@ -105,38 +137,6 @@
    "product": "ServiceNow AI Platform",
    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
    "dateAdded": "2026-12-22",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "dateAdded": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "dateAdded": "2026-12-18",
-   "ransomware": false
-  },
-  {
-   "cveID": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
    "ransomware": false
   }
  ]
